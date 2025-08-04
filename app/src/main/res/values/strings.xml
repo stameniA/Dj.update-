@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Art Of DJing</string>
+    <string name="day_1">Day 1</string>
+    <string name="day_2">Day 2</string>
+    <string name="day_3">Day 3</string>
+    <string name="day_4">Day 4</string>
+    <string name="day_5">Day 5</string>
+    <string name="day_6">Day 6</string>
+    <string name="day_7">Day 7</string>
+    <string name="day_8">Day 8</string>
+    <string name="day_9">Day 9</string>
+    <string name="day_10">Day 10</string>
+    <string name="day_11">Day 11</string>
+    <string name="day_12">Day 12</string>
+    <string name="day_13">Day 13</string>
+    <string name="day_14">Day 14</string>
+    <string name="day_15">Day 15</string>
+
+    <string name="title_1">What Does It Mean to Be a Good DJ?</string>
+    <string name="title_2">What Is Beatmatching?</string>
+    <string name="title_3">Get to Know Your Equipment</string>
+    <string name="title_4">Prepare for Your Gig</string>
+    <string name="title_5">Always Carry Backup</string>
+    <string name="title_6">Dynamics in Your Set</string>
+    <string name="title_7">How to Read People</string>
+    <string name="title_8">Advanced Mixing Techniques</string>
+    <string name="title_9">Using Effects in Mixing</string>
+    <string name="title_10">Club vs Festival</string>
+    <string name="title_11">Crate Digging: Finding Unique Tracks</string>
+    <string name="title_12">Organizing Your Library</string>
+    <string name="title_13">Practice Transitions, Not Just Tracks</string>
+    <string name="title_14">Know Your Phrasing</string>
+    <string name="title_15">Don’t Overmix</string>
+
+
+
+    <string name="text_1">Being a good DJ means creating the right atmosphere, smoothly connecting songs, and keeping the crowd engaged with your track selection and mixing skills.</string>
+    <string name="text_2">Beatmatching is syncing the tempo of two songs so their rhythms match, allowing seamless transitions without breaks in the music.</string>
+    <string name="text_3">Before mixing, familiarize yourself with your mixer, controllers, headphones, and the software you’ll be using.</string>
+    <string name="text_4">Organize your playlist, check your gear, and mentally focus before stepping up to the DJ booth.</string>
+    <string name="text_5">Bring USBs, cables, and even a playlist on your phone—tech can fail, but preparation keeps the music going.</string>
+    <string name="text_6">Build your set’s energy naturally by mixing tracks that gradually increase and decrease intensity to keep the crowd engaged.</string>
+    <string name="text_7">Pay attention to dance moves, facial expressions, and crowd interaction to know when to change style or tempo.</string>
+    <string name="text_8">Learn looping, filtering, and complex transitions to make your set more dynamic and interesting.</string>
+    <string name="text_9">Add depth and character with effects like echo, reverb, and filters—but use them sparingly to avoid overwhelming the mix.</string>
+    <string name="text_10">Festivals usually have bigger, more energetic crowds, while clubs offer a more intimate vibe—adapt your set and techniques accordingly.</string>
+    <string name="text_11">Don’t rely only on charts—explore lesser-known artists, old vinyl, or niche genres to make your sets stand out.</string>
+    <string name="text_12">Use playlists, color coding, and tags in your software to quickly find tracks by genre, mood, or energy level.</string>
+    <string name="text_13">Practicing how songs blend is more important than memorizing tracks. Focus on smooth transitions and phrasing.</string>
+    <string name="text_14">Most music is structured in 4, 8, or 16-bar phrases. Mixing on phrase boundaries makes transitions sound professional.</string>
+    <string name="text_15">Sometimes, letting a track play is better than forcing a complex transition. Know when to step back.</string>
+
+    <string name="expand_more_button">Expand more button</string>
+
+</resources>
